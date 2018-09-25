@@ -1,5 +1,3 @@
-# Setting up local repository
-
 1. Fork CKEditor repository on Github at [https://github.com/liferay/liferay-ckeditor](https://github.com/liferay/liferay-ckeditor)
 
 2. Clone repository on local machine
