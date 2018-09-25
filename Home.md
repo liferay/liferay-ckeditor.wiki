@@ -6,7 +6,7 @@ This wiki contains all the information to maintain and support our own CKEditor 
 In case you have any questions, please email [Byran Zaugg]( https://github.com/blzaugg) or [Jonathan Mak]( https://github.com/jonmak08).
 
 ## CKEditor Browser Compatibility
-* Internet Explorer 6 is not supported for CKEditor 4.
+* Internet Explorer 6 is NOT supported for CKEditor 4.
 * CKEditor 4.1.3 is the last release to support Internet Explorer 7 and Firefox 3.6.​
 * **NOTE:** When determining CKEditor browser support, please keep in mind [Liferay Portal's browser support](https://web.liferay.com/services/support/compatibility-matrix)
 
