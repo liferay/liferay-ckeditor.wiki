@@ -1,4 +1,4 @@
-1. **Copy the new ZIP files (CKEditor, WSC, SCAYT)** to _portal-web\third-party_
+1. **Copy the new ZIP files (CKEditor, WSC, SCAYT)** to `portal-web\third-party`
 
 **Note:** Because CKEditor plugins may be version dependent, you may also need to download and update the [ WebSpellChecker (WSC)](https://ckeditor.com/cke4/addon/wsc) and [SpellCheckAsYouType (SCAYT)](https://ckeditor.com/cke4/addon/scayt) plugins.
 
