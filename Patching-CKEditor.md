@@ -50,4 +50,6 @@ Please format entries as:
 
 **IMPORTANT:** Be sure you have tested the new CKEditor ZIP in Portal before sending to repository owner.  **Do not commit ZIP to Portal**.
 
+```
 $ git pr -u <REPO_OWNERS_GITHUB_ID> -b ee-?.?.x submit "<JIRA_ID>"
+```
