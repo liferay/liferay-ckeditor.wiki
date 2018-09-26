@@ -15,14 +15,15 @@ $ git checkout ee-?.?.x
 ```
 
 **IMPORTANT:** Commit messages must follow these patterns or they will be rejected.
+* For backporting an original CKEditor commit.
 
-    * For backporting an original CKEditor commit.
 ```
 LPS-1234 Original CKEditor commit message.
 http://dev.ckeditor.com/ticket/5678
 ```
 
-    * For your own custom commits.
+* For your own custom commits.
+
 ```
 LPS-1234 Your own descriptive message.
 ```
