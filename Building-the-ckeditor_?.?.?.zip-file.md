@@ -12,10 +12,7 @@ $ bash release.sh
 
 **Note:** For Windows, you will need to run _release.bat_
 
-Release files will be in:
-```
-_dev/releaser/release
-```
+Release files will be in `_dev/releaser/release`:
 
 **For 4.x:**
 ```
@@ -24,7 +21,4 @@ $ rm -rf release
 $ bash build.sh [dev] # dev for uncompressed development version
 ```
 
-Release files will be in:
-```
-dev/builder/release
-```
+Release files will be in `dev/builder/release`:
