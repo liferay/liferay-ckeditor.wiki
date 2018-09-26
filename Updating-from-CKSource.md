@@ -26,4 +26,4 @@ $ git merge 4.5.x # or tag
 
 Git tags that reference SVN tags are not useful, or needed, and may cause confusion. **Do not** convert SVN tags into Git tags.
 
-git-svn does not do this automatically. git-svn makes an assumption that SVN tags may have been modified since being created, so it treats them as SVN branches, prefixed with /tags/.
+`git-svn` does not do this automatically. `git-svn` makes an assumption that SVN tags may have been modified since being created, so it treats them as SVN branches, prefixed with `/tags/`.
