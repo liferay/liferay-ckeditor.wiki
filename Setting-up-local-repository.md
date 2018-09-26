@@ -20,7 +20,7 @@ $ git branch ee-4.5.x origin/ee-4.5.x
 
 **NOTE:** 3.6.x requires subversion.
 
-**IMPORTANT:** In order to ensure a consistent git-svn commit tree in Git, git-svn must be initialized the same way on every repository. **You must use the provided setup-git-svn.sh script**. If the git-svn init in setup-git-svn.sh needs to be modified, all existing 3.6.x branches/tags, including upstream and origin, may need to be deleted and recreated.
+**IMPORTANT:** In order to ensure a consistent git-svn commit tree in Git, git-svn must be initialized the same way on every repository. **You must use the provided `setup-git-svn.sh` script**. If the `git-svn init` in `setup-git-svn.sh` needs to be modified, all existing 3.6.x branches/tags, including upstream and origin, may need to be deleted and recreated.
 ```
 $ git checkout ee-3.6.x
 $ git pull upstream ee-3.6.x
